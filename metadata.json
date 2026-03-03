@@ -1,0 +1,5 @@
+{
+  "name": "Tic Tac Toe",
+  "description": "A beautiful, modern Tic Tac Toe game built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": []
+}
